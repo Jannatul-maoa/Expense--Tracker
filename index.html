@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Expense Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Expense Tracker</h1>
+
+<h2 id="balance">Balance: $0</h2>
+
+<input type="text"
+id="text"
+placeholder="Enter description">
+
+<input type="number"
+id="amount"
+placeholder="Enter amount">
+
+<p>
+(+ amount = Income / - amount = Expense)
+</p>
+
+<button onclick="addTransaction()">
+Add Transaction
+</button>
+
+<ul id="list"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
